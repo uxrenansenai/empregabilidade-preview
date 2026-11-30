@@ -1574,3 +1574,6 @@ main.carreira-tech-2026 .form-container ._form ._checkbox-radio label { font-fam
   main.carreira-tech-2026 .bt-card__title { font-size: 22px; line-height: 1.3; }
   main.carreira-tech-2026 .hero-intro .hero-description { font-size: 16px; }
 }
+/* Estrutura de layout igual às outras páginas (v1.4): 1200px de conteúdo útil no desktop e 20px de margem no celular. */
+@media (min-width: 1400px) { main.carreira-tech-2026 .container { max-width: 1224px; } }
+@media (max-width: 575.98px) { main.carreira-tech-2026 .container { padding-left: 20px; padding-right: 20px; } }

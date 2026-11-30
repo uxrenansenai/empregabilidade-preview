@@ -409,7 +409,7 @@ fieldset{border:0;padding:0;margin:0 0 16px}
 
 /* ===== OVERRIDES: page style from para-empresas.css (tokens) ===== */
 html{scroll-padding-top:96px}
-.wrap{max-width:1200px;padding:0 24px}
+.wrap{max-width:1440px;padding:0 20px}
 @media (min-width:992px){.wrap{padding:0 120px}main section{padding:80px 0}}
 main h1,main h2{font-weight:700;letter-spacing:-1px;line-height:1.2;color:#111827}
 main h1{font-size:32px}
@@ -498,7 +498,7 @@ main .e-head p{margin:0;color:#6b7280;font-size:16px;line-height:1.6}
 main .e-head--left{text-align:left;margin:0 0 32px;max-width:none}
 main .e-head--invert h2{color:#fff}main .e-head--invert p{color:#d1d5db}
 @media (min-width:992px){main .e-head h2{font-size:40px}main .e-head p{font-size:18px}main .e-head{margin-bottom:48px}main .e-head--left h2{font-size:40px}}
-.e-wide{max-width:1320px}
+.e-wide{max-width:1440px}
 @media (min-width:992px){.e-wide{padding:0 120px}}
 .e-ico{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;flex:none;background:linear-gradient(110deg,#2ca942 15.8%,#55b13a 54.8%,#52b934 86.6%)}
 .e-ico img{width:24px;height:24px;display:block}
