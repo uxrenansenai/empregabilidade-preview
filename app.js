@@ -10,6 +10,21 @@
     alvo.scrollIntoView({behavior:'instant',block:'start'}); alvo.setAttribute('tabindex','-1'); alvo.focus({preventScroll:true});
   })}
 
+  // Link vindo de outra página direto para uma seção desta (ex.: banner do Início → lista de interesse do Carreira Tech).
+  // Aceita #/rota?secao=<id> e o pedido guardado na aba (sessionStorage "sctec-secao"), que sobrevive à troca de endereço do site publicado.
+  (function(){
+    var id=null;
+    try{var q=location.hash.split('?')[1]; if(q) id=new URLSearchParams(q).get('secao')}catch(e){}
+    try{var s=sessionStorage.getItem('sctec-secao'); if(s){ if(!id) id=s; sessionStorage.removeItem('sctec-secao') }}catch(e){}
+    if(!id) return;
+    var tentativas=0;
+    (function ir(){
+      var alvo=document.getElementById(id);
+      if(!alvo){ if(++tentativas<20) setTimeout(ir,100); return }
+      setTimeout(function(){ alvo.style.scrollMarginTop='96px'; alvo.scrollIntoView({behavior:'instant',block:'start'}) },150);
+    })();
+  })();
+
   // Links que ainda não existem no protótipo (href="#") ficam parados: só navegam os links das telas do protótipo (#/rota).
   if(!window.SCTEC_LINKS_VAZIOS){window.SCTEC_LINKS_VAZIOS=true;document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href="#"]'); if(a) e.preventDefault();
