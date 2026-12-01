@@ -130,7 +130,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             <ul class="banners px-0 position-relative mb-0">
                   
           
-          <!-- RASCUNHO (v1.4): substitui o banner de resultado do Carreira Tech. Leva para a lista de interesse do próximo ciclo.
+          <!-- RASCUNHO (v1.4): substitui o banner de resultado do Carreira Tech, nos moldes do banner IA para DEVs (pedido do cliente). Leva para a lista de interesse do próximo ciclo.
                Trocar as imagens pela arte oficial antes de publicar. -->
           <li class="item active"
               data-banner="1"
@@ -139,12 +139,12 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             <a class="w-100 d-block" href="#/carreira-tech?secao=garanta-acesso"
                onclick="try{sessionStorage.setItem('sctec-secao','garanta-acesso')}catch(e){}">
                                   <img src="sctec-site/uploads/2026/11/Banner-Carreira-Tech-Lista-Interesse-Desktop.png"
-                       alt="Trilha Carreira Tech: novo ciclo em breve. Entre na lista de interesse e seja avisado."
+                       alt="Carreira Tech: novo ciclo em breve. Entre na lista de interesse e seja avisado."
                        class="d-none d-sm-block"
                        fetchpriority="high" loading="eager" width="1200" height="515"
                        >
                                   <img src="sctec-site/uploads/2026/11/Banner-Carreira-Tech-Lista-Interesse-Mobile.png"
-                       alt="Trilha Carreira Tech: novo ciclo em breve. Entre na lista de interesse e seja avisado."
+                       alt="Carreira Tech: novo ciclo em breve. Entre na lista de interesse e seja avisado."
                        class="d-sm-none"
                        fetchpriority="high" loading="eager" width="335" height="480"
                        >
