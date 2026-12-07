@@ -109,11 +109,14 @@ var e=`<!doctype html>
                     <img src="https://sctec.scti.sc.gov.br/wp-content/themes/sc-tec/assets/img/icons/icon-diagnostico-trilha.svg" alt="" class="btn-edital-documentos__icon" width="17" height="23" aria-hidden="true">
                     <span class="btn-edital-documentos__text">Descubra sua trilha Tech</span>
                 </button>
-                <a href="#" class="btn-edital-documentos btn-edital-documentos--outline-green hero-cta__button hero-cta__button--link">
-                    <span class="btn-edital-documentos__text">Editais e resultados</span>
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19 19H5V5H12V3H5C3.89 3 3 3.9 3 5V19C3 20.1 3.89 21 5 21H19C20.1 21 21 20.1 21 19V12H19V19ZM14 3V5H17.59L7.76 14.83L9.17 16.24L19 6.41V10H21V3H14Z" fill="currentColor"/></svg>
+                <a href="#garanta-acesso" class="btn-edital-documentos btn-edital-documentos--outline-green hero-cta__button hero-cta__button--inscricao js-scroll-to-form">
+                    <span class="btn-edital-documentos__text">Inscreva-se</span>
                 </a>
             </div>
+            <a href="#" class="hero-cta__editais" data-component="HeroLinkEditais">
+                Editais e resultados
+                <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5H12V3H5C3.89 3 3 3.9 3 5V19C3 20.1 3.89 21 5 21H19C20.1 21 21 20.1 21 19V12H19V19ZM14 3V5H17.59L7.76 14.83L9.17 16.24L19 6.41V10H21V3H14Z" fill="currentColor"/></svg>
+            </a>
             </div><!-- /hero-intro__texto -->
      <section class="video-carousel" aria-label="Carrossel de vídeos da jornada">
 
@@ -626,7 +629,7 @@ var e=`<!doctype html>
             </div><!-- /hero-intro -->
 
             <div class="trilha-escolha">
-            <h2 class="secao-titulo">Escolha sua trilha</h2><p class="secao-sub">Três áreas de formação gratuita, escolha a que combina com você.</p><div class="hero-pills nav nav-tabs" role="tablist">
+            <h2 class="secao-titulo">Escolha sua trilha</h2><p class="secao-sub">Três áreas de formação gratuita. Escolha a que combina com você.</p><div class="hero-pills nav nav-tabs" role="tablist">
                 <button type="button" class="hero-pill hero-pill--dev nav-link active" id="hero-tab-dev" data-bs-toggle="tab" data-bs-target="#hero-panel-dev" role="tab" aria-controls="hero-panel-dev" aria-selected="true">Desenvolvimento de Software</button>
                 <button type="button" class="hero-pill hero-pill--dados nav-link" id="hero-tab-dados" data-bs-toggle="tab" data-bs-target="#hero-panel-dados" role="tab" aria-controls="hero-panel-dados" aria-selected="false">Análise de Dados</button>
                 <button type="button" class="hero-pill hero-pill--ia nav-link" id="hero-tab-ia" data-bs-toggle="tab" data-bs-target="#hero-panel-ia" role="tab" aria-controls="hero-panel-ia" aria-selected="false">Inteligência Artificial</button>
@@ -691,7 +694,7 @@ var e=`<!doctype html>
                                     <h2 class="hero-card__title">Análise de Dados</h2>
                                 </div>
                                 <p class="hero-card__description">
-                                    A trilha reúne conteúdos sobre análise de dados, abordando conteúdos sobre coleta, organização, tratamento, visualização e interpretação de dados, além de fundamentos de Ciência de Dados, Business Intelligence e Data Analytics.
+                                    A trilha aborda conteúdos sobre coleta, organização, tratamento, visualização e interpretação de dados, além de fundamentos de Ciência de Dados, Business Intelligence e Data Analytics.
                                 </p>
                                 <div class="hero-card__tags">
                                     <span class="hero-card__tag">Data-Science</span>
@@ -1123,8 +1126,23 @@ var e=`<!doctype html>
 <span class="etapa-carga"><span class="etapa-carga__valor">16h</span></span>
 <svg class="etapa-gatilho__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button></h2>
+<div class="etapa-datas active" data-trilha="dev" data-component="EtapaDatas"><ul class="etapa-datas__lista" aria-label="Datas do Despertar">
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Diagnóstico de Carreira</span><span class="etapa-datas__data">Já disponível</span></li>
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Palestra</span><span class="etapa-datas__data"><time datetime="2027-02-16">16/02/2027</time></span></li>
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Trilhas Rápidas</span><span class="etapa-datas__data"><time datetime="2027-02-22">22</time> a <time datetime="2027-02-26">26/02/2027</time></span></li>
+</ul></div>
+<div class="etapa-datas" data-trilha="dados" data-component="EtapaDatas"><ul class="etapa-datas__lista" aria-label="Datas do Despertar">
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Diagnóstico de Carreira</span><span class="etapa-datas__data">Já disponível</span></li>
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Palestra</span><span class="etapa-datas__data"><time datetime="2027-02-17">17/02/2027</time></span></li>
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Trilhas Rápidas</span><span class="etapa-datas__data"><time datetime="2027-03-01">1º</time> a <time datetime="2027-03-05">05/03/2027</time></span></li>
+</ul></div>
+<div class="etapa-datas" data-trilha="ia" data-component="EtapaDatas"><ul class="etapa-datas__lista" aria-label="Datas do Despertar">
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Diagnóstico de Carreira</span><span class="etapa-datas__data">Já disponível</span></li>
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Palestra</span><span class="etapa-datas__data"><time datetime="2027-02-18">18/02/2027</time></span></li>
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Trilhas Rápidas</span><span class="etapa-datas__data"><time datetime="2027-03-08">8</time> a <time datetime="2027-03-12">12/03/2027</time></span></li>
+</ul></div>
 <div class="etapa-corpo" id="etapa-1-corpo" role="region" aria-labelledby="etapa-1-gatilho">
-<ul class="etapa-fatos"><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg><span>Aulas gravadas no YouTube, assista quando quiser</span></li><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4.5a4 4 0 0 1 0 7M18 15.5c2.4.6 4 2.5 4 5.5"/></svg><span>Palestras com especialistas</span></li></ul>
+<ul class="etapa-fatos"><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg><span>Aulas gravadas disponíveis no YouTube. Assista quando quiser</span></li><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4.5a4 4 0 0 1 0 7M18 15.5c2.4.6 4 2.5 4 5.5"/></svg><span>Palestras com especialistas</span></li></ul>
 <div class="etapa-conteudo">
 <div class="etapa-painel active" id="painel-despertar-dev" data-trilha="dev">
 
@@ -1193,6 +1211,15 @@ var e=`<!doctype html>
 <span class="etapa-carga"><span class="etapa-carga__valor">20h</span></span>
 <svg class="etapa-gatilho__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button></h2>
+<div class="etapa-datas active" data-trilha="dev" data-component="EtapaDatas"><ul class="etapa-datas__lista" aria-label="Datas dos Primeiros Passos">
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Cursos introdutórios</span><span class="etapa-datas__data"><time datetime="2027-02-26">26/02/2027</time> a <time datetime="2027-03-21">21/03/2027</time></span></li>
+</ul></div>
+<div class="etapa-datas" data-trilha="dados" data-component="EtapaDatas"><ul class="etapa-datas__lista" aria-label="Datas dos Primeiros Passos">
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Cursos introdutórios</span><span class="etapa-datas__data"><time datetime="2027-03-05">05/03/2027</time> a <time datetime="2027-03-21">21/03/2027</time></span></li>
+</ul></div>
+<div class="etapa-datas" data-trilha="ia" data-component="EtapaDatas"><ul class="etapa-datas__lista" aria-label="Datas dos Primeiros Passos">
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Cursos introdutórios</span><span class="etapa-datas__data"><time datetime="2027-03-12">12/03/2027</time> a <time datetime="2027-03-21">21/03/2027</time></span></li>
+</ul></div>
 <div class="etapa-corpo" id="etapa-2-corpo" role="region" aria-labelledby="etapa-2-gatilho" hidden>
 <ul class="etapa-fatos"><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><span>Online, com certificado SENAI</span></li><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v12M18 9v12M6 15c0 3 12 0 12-6"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/></svg><span>Faça mais de uma trilha antes de decidir</span></li><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-6 4 4 6-7M15 8h5v5"/></svg><span>Seu desempenho conta para a etapa seguinte</span></li></ul>
 <div class="etapa-conteudo">
@@ -1285,6 +1312,12 @@ var e=`<!doctype html>
 <span class="etapa-carga"><span class="etapa-carga__valor">300h</span></span>
 <svg class="etapa-gatilho__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button></h2>
+<div class="etapa-datas" data-component="EtapaDatas"><ul class="etapa-datas__lista" aria-label="Datas do Profissionalizar">
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Apuração</span><span class="etapa-datas__data"><time datetime="2027-04-12">12/04/2027</time></span></li>
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Resultado preliminar</span><span class="etapa-datas__data"><time datetime="2027-04-13">13/04/2027</time></span></li>
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Resultado final</span><span class="etapa-datas__data"><time datetime="2027-04-15">15/04/2027</time></span></li>
+<li class="etapa-datas__item"><span class="etapa-datas__atividade">Início das aulas</span><span class="etapa-datas__data"><time datetime="2027-04-26">26/04/2027</time></span></li>
+</ul></div>
 <div class="etapa-corpo" id="etapa-3-corpo" role="region" aria-labelledby="etapa-3-gatilho" hidden>
 <ul class="etapa-fatos"><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg><span>Online, com aulas ao vivo e certificado SENAI</span></li><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4.5a4 4 0 0 1 0 7M18 15.5c2.4.6 4 2.5 4 5.5"/></svg><span>Professores, mentoria de carreira e inglês técnico</span></li><li><svg class="etapa-fatos__icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v6M12 16.5v.01"/></svg><span>Vagas limitadas, pela classificação nas etapas anteriores</span></li></ul>
 <div class="etapa-conteudo">
@@ -1781,8 +1814,8 @@ var e=`<!doctype html>
   </div>
   <div class="bt-card__text">
     <span class="bt-card__eyebrow">Empregabilidade</span>
-    <h3 class="bt-card__title" id="bt-title">Escolha uma trilha, conclua e <em>faça parte do Banco de Talentos.</em></h3>
-    <p class="bt-card__desc">Ao concluir a etapa <b>Profissionalizar</b>, a equipe SCTEC inclui seu perfil no Banco de Talentos, onde empresas e talentos se encontram.</p>
+    <h3 class="bt-card__title" id="bt-title">Escolha uma trilha e <em>faça parte do Banco de Talentos</em></h3>
+    <p class="bt-card__desc">Ao ingressar na etapa <b>Profissionalizar</b>, você também pode fazer parte do Banco de Talentos, que conecta empresas e talentos.</p>
     <a class="bt-card__cta hero-actions__btn hero-actions__btn--primary" href="https://sctec.scti.sc.gov.br/empresas/#talentos">Saiba mais <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </aside>
@@ -1832,7 +1865,7 @@ var e=`<!doctype html>
                 <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4.5M12 17.5h.01"/></svg>
             </span>
             <p class="duvidas-card__text">
-                Para consultar as principais dúvidas sobre o Carreira Tech, acesse o menu <a href="#" class="duvidas-card__link">Dúvidas</a>.
+                Encontre respostas para as perguntas mais frequentes no menu <a href="#" class="duvidas-card__link">Dúvidas</a>.
             </p>
         </div>
     </div>
@@ -1841,8 +1874,12 @@ var e=`<!doctype html>
         <section id="garanta-acesso" class="form-section">
     <div class="container">
         <div class="form-header text-center">
-            <h2 class="form-title">Lista de interesse</h2>
-            <p class="form-subtitle">Seja avisado quando novas turmas abrirem. Preencha os seus dados abaixo para entrar na nossa lista de interesse oficial. O cadastro não significa garantia da realização de turmas.</p>
+            <h2 class="form-title">Inscreva-se no Carreira Tech</h2>
+            <ul class="form-datas" data-component="FormDatas" aria-label="Datas do ciclo">
+                <li class="form-datas__item"><span class="form-datas__rotulo">Início (etapa Despertar)</span><span class="form-datas__data">a partir de <time datetime="2027-02-16">16 de fevereiro de 2027</time></span></li>
+                <li class="form-datas__item"><span class="form-datas__rotulo">Classificação final (etapa Profissionalizar)</span><span class="form-datas__data"><time datetime="2027-04-15">15 de abril de 2027</time></span></li>
+            </ul>
+            <p class="form-subtitle">Cadastre-se abaixo para começar a sua trilha e concorrer a uma vaga nas formações principais:</p>
         </div>
 
         <div class="form-stats">

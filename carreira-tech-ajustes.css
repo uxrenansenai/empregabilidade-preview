@@ -568,6 +568,22 @@ main.carreira-tech-2026 .form-section { padding: 72px 0; }
 main.carreira-tech-2026 .form-header { margin-bottom: 32px; }
 main.carreira-tech-2026 .form-title { margin-bottom: 12px; color: #fff; }
 main.carreira-tech-2026 .form-subtitle { font-size: 16px; font-weight: 400; line-height: 24px; }
+/* datas gerais do ciclo, logo acima do formulário */
+main.carreira-tech-2026 .form-datas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 8px 0 20px; padding: 0; list-style: none; }
+main.carreira-tech-2026 .form-datas__item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 20px;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 12px;
+  background: rgba(255,255,255,.16);
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  text-align: center;
+}
+main.carreira-tech-2026 .form-datas__rotulo { font-size: 14px; line-height: 20px; opacity: .85; }
+main.carreira-tech-2026 .form-datas__data { font-family: "Montserrat", sans-serif; font-size: 18px; font-weight: 700; line-height: 26px; }
 main.carreira-tech-2026 .form-stats-declaracao { display: none; }
 main.carreira-tech-2026 .form-stats { margin-bottom: 32px; }
 main.carreira-tech-2026 .form-stats-items { gap: 12px; }
@@ -1145,6 +1161,32 @@ main.carreira-tech-2026 .etapa-gatilho[aria-expanded="true"] .etapa-gatilho__set
 main.carreira-tech-2026 .etapa-gatilho[aria-expanded="true"] { border-bottom-color: transparent; }
 main.carreira-tech-2026 .etapa-section:has(.etapa-gatilho[aria-expanded="true"]) .etapa-numero__circle { background: var(--ct-verde); color: #fff; }
 
+/* Datas do ciclo em cada etapa: visíveis fora do acordeão, em chips na cor da trilha escolhida.
+   Etapas com datas por trilha têm um bloco por trilha (data-trilha); etapas-abas.js mostra o da trilha ativa. */
+main.carreira-tech-2026 .etapa-title:has(+ .etapa-datas) .etapa-gatilho { padding-bottom: 12px; border-bottom-color: transparent; }
+main.carreira-tech-2026 .etapa-datas { padding: 0 0 20px; border-bottom: 1px solid var(--ct-linha); }
+main.carreira-tech-2026 .etapa-datas[data-trilha]:not(.active) { display: none; }
+main.carreira-tech-2026 .etapa-section:has(.etapa-gatilho[aria-expanded="true"]) .etapa-datas { border-bottom-color: transparent; }
+main.carreira-tech-2026 .etapa-datas__lista { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+main.carreira-tech-2026 .etapa-datas__item {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  padding: 6px 14px;
+  border: 1px solid color-mix(in srgb, var(--area, var(--ct-verde)) 55%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--area, var(--ct-verde)) 16%, transparent);
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+}
+main.carreira-tech-2026 .etapa-datas__atividade { color: var(--ct-texto); }
+main.carreira-tech-2026 .etapa-datas__data { color: var(--ct-ink); font-family: "Montserrat", sans-serif; font-weight: 700; white-space: nowrap; }
+@media screen and (max-width: 640px) {
+  main.carreira-tech-2026 .etapa-datas__item { border-radius: 12px; }
+}
+
 main.carreira-tech-2026 .etapa-corpo { padding: 0 0 32px; }
 main.carreira-tech-2026 .etapa-corpo[hidden] { display: none; }
 main.carreira-tech-2026 .etapa-fatos { display: grid; gap: 8px; margin: 0 0 20px; padding: 0; list-style: none; }
@@ -1394,6 +1436,28 @@ main.carreira-tech-2026 .hero-cta .hero-cta__button--link:focus-visible { color:
 main.carreira-tech-2026 .hero-cta .hero-cta__button--link:hover svg,
 main.carreira-tech-2026 .hero-cta .hero-cta__button--link:hover svg path { fill: #fff; }
 main.carreira-tech-2026 .hero-cta .hero-cta__button--link svg { fill: #2CA942; }
+
+main.carreira-tech-2026 .hero-cta .hero-cta__button--inscricao { border-color: var(--ct-verde); background: #fff; }
+main.carreira-tech-2026 .hero-cta .hero-cta__button--inscricao .btn-edital-documentos__text { background: none; color: var(--ct-verde); -webkit-text-fill-color: currentColor; }
+main.carreira-tech-2026 .hero-cta .hero-cta__button--inscricao:hover { border-color: var(--ct-verde); background: var(--ct-verde); }
+main.carreira-tech-2026 .hero-cta .hero-cta__button--inscricao:hover .btn-edital-documentos__text { color: #fff; }
+
+/* Primeira dobra: duas ações em botão (Descubra sua trilha, Inscreva-se) e Editais como link de texto logo abaixo */
+main.carreira-tech-2026 .hero-cta__editais {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  color: var(--ct-verde);
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-decoration: none;
+}
+main.carreira-tech-2026 .hero-cta__editais:hover { color: var(--ct-verde-escuro); text-decoration: underline; text-underline-offset: 3px; }
+main.carreira-tech-2026 .hero-cta__editais:focus-visible { outline: 2px solid var(--ct-verde); outline-offset: 2px; border-radius: 4px; }
+main.carreira-tech-2026 .hero-cta__editais svg { flex: 0 0 18px; }
 
 /* Botão flutuante "Lista de interesse": mesmo estilo da produção */
 main.carreira-tech-2026 .sticky-cta-button { position: fixed; bottom: 20px; right: 20px; z-index: 9998; display: flex; align-items: center; gap: 8px; padding: 16px 28px; border-radius: 80px; background: #141414; box-shadow: 0 0 12px rgba(20,20,20,.1), 0 0 10px rgba(20,20,20,.2); color: #fff; text-decoration: none; font-family: "Roboto", sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: background-color .2s; }

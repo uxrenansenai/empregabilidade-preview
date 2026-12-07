@@ -37,7 +37,8 @@ var e=`/* Carreira Tech: jornada em acordeão, controlada pelo seletor "Escolha 
     }
 
     function definirTrilha(trilha) {
-        document.querySelectorAll('.etapa-painel[data-trilha]').forEach(function (p) {
+        // painéis e datas de cada etapa seguem a trilha escolhida
+        document.querySelectorAll('.etapa-painel[data-trilha], .etapa-datas[data-trilha]').forEach(function (p) {
             p.classList.toggle('active', p.dataset.trilha === trilha);
         });
     }
