@@ -666,8 +666,8 @@ var e=`<!doctype html>
                                     <span class="hero-card__tag">Back-end</span>
                                     <span class="hero-card__tag">Mobile</span>
                                 </div>
-                                <span class="hero-card__cta hero-card__cta--pill">Lista de interesse</span>
-                                <span class="hero-card__cta hero-card__cta--link">Lista de interesse</span>
+                                <span class="hero-card__cta hero-card__cta--pill">Inscreva-se</span>
+                                <span class="hero-card__cta hero-card__cta--link">Inscreva-se</span>
                             </div>
                         </div>
                     </div>
@@ -701,8 +701,8 @@ var e=`<!doctype html>
                                     <span class="hero-card__tag">Business Intelligence</span>
                                     <span class="hero-card__tag">Data Analytics</span>
                                 </div>
-                                <span class="hero-card__cta hero-card__cta--pill">Lista de interesse</span>
-                                <span class="hero-card__cta hero-card__cta--link">Lista de interesse</span>
+                                <span class="hero-card__cta hero-card__cta--pill">Inscreva-se</span>
+                                <span class="hero-card__cta hero-card__cta--link">Inscreva-se</span>
                             </div>
                         </div>
                     </div>
@@ -736,8 +736,8 @@ var e=`<!doctype html>
                                     <span class="hero-card__tag">Machine Learning</span>
                                     <span class="hero-card__tag">Visão Computacional</span>
                                 </div>
-                                <span class="hero-card__cta hero-card__cta--pill">Lista de interesse</span>
-                                <span class="hero-card__cta hero-card__cta--link">Lista de interesse</span>
+                                <span class="hero-card__cta hero-card__cta--pill">Inscreva-se</span>
+                                <span class="hero-card__cta hero-card__cta--link">Inscreva-se</span>
                             </div>
                         </div>
                     </div>
@@ -897,7 +897,7 @@ var e=`<!doctype html>
                     </div>
 
                     <div class="hero-actions">
-                        <a href="#garanta-acesso" class="hero-actions__btn hero-actions__btn--primary js-scroll-to-form">Entrar na lista de interesse</a>
+                        <a href="#garanta-acesso" class="hero-actions__btn hero-actions__btn--primary js-scroll-to-form">Inscreva-se</a>
                         <button type="button" class="hero-actions__btn hero-actions__btn--secondary js-toggle-etapas" aria-expanded="false" aria-controls="trilha-etapas"><span class="js-toggle-etapas__texto">Ver etapas da trilha</span><svg class="js-toggle-etapas__seta" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="m6 9 6 6 6-6"/></svg></button>
                     </div>
                 </div>
@@ -1020,7 +1020,7 @@ var e=`<!doctype html>
                     </div>
 
                     <div class="hero-actions">
-                        <a href="#garanta-acesso" class="hero-actions__btn hero-actions__btn--primary js-scroll-to-form">Entrar na lista de interesse</a>
+                        <a href="#garanta-acesso" class="hero-actions__btn hero-actions__btn--primary js-scroll-to-form">Inscreva-se</a>
                         <button type="button" class="hero-actions__btn hero-actions__btn--secondary js-toggle-etapas" aria-expanded="false" aria-controls="trilha-etapas"><span class="js-toggle-etapas__texto">Ver etapas da trilha</span><svg class="js-toggle-etapas__seta" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="m6 9 6 6 6-6"/></svg></button>
                     </div>
                 </div>
@@ -1103,7 +1103,7 @@ var e=`<!doctype html>
                     </div>
 
                     <div class="hero-actions">
-                        <a href="#garanta-acesso" class="hero-actions__btn hero-actions__btn--primary js-scroll-to-form">Entrar na lista de interesse</a>
+                        <a href="#garanta-acesso" class="hero-actions__btn hero-actions__btn--primary js-scroll-to-form">Inscreva-se</a>
                         <button type="button" class="hero-actions__btn hero-actions__btn--secondary js-toggle-etapas" aria-expanded="false" aria-controls="trilha-etapas"><span class="js-toggle-etapas__texto">Ver etapas da trilha</span><svg class="js-toggle-etapas__seta" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="m6 9 6 6 6-6"/></svg></button>
                     </div>
                 </div>
@@ -2646,7 +2646,7 @@ Política de Privacidade
 
     
     
-<a href="#garanta-acesso" class="sticky-cta-button" aria-label="Lista de interesse - ir para formulário">
+<a href="#garanta-acesso" class="sticky-cta-button" aria-label="Inscreva-se - ir para formulário">
     <span class="sticky-cta-button__icon" aria-hidden="true">
                 <svg width="28" height="28" viewBox="0 0 22.2 22.2" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M11.08 6.42C9.8 6.42 8.7 6.87 7.79 7.79C6.87 8.7 6.42 9.8 6.42 11.08C6.42 12.01 6.67 12.86 7.16 13.62C7.66 14.39 8.33 14.96 9.18 15.34C9.41 15.45 9.57 15.62 9.67 15.84C9.77 16.07 9.77 16.3 9.67 16.53C9.57 16.73 9.42 16.89 9.22 16.99C9.02 17.1 8.82 17.1 8.61 17C7.42 16.5 6.46 15.72 5.74 14.64C5.03 13.57 4.67 12.38 4.67 11.08C4.67 9.3 5.29 7.79 6.54 6.54C7.79 5.29 9.3 4.67 11.08 4.67C12.39 4.67 13.58 5.03 14.67 5.74C15.75 6.46 16.53 7.43 17.02 8.64C17.11 8.84 17.1 9.05 17 9.25C16.89 9.46 16.74 9.6 16.53 9.69C16.3 9.79 16.06 9.79 15.84 9.68C15.61 9.57 15.44 9.4 15.33 9.17C14.95 8.32 14.38 7.65 13.61 7.16C12.85 6.66 12 6.42 11.08 6.42ZM11.08 1.75C8.48 1.75 6.27 2.65 4.46 4.46C2.65 6.27 1.75 8.48 1.75 11.08C1.75 13.61 2.59 15.75 4.27 17.52C5.95 19.28 8.04 20.24 10.54 20.38C10.79 20.4 11 20.51 11.18 20.69C11.36 20.88 11.45 21.1 11.43 21.35C11.42 21.59 11.33 21.8 11.16 21.97C11 22.13 10.79 22.21 10.54 22.2C9.05 22.14 7.67 21.79 6.39 21.17C5.11 20.55 4 19.73 3.05 18.72C2.09 17.71 1.35 16.54 0.81 15.23C0.27 13.91 0 12.53 0 11.08C0 9.55 0.29 8.11 0.87 6.76C1.46 5.41 2.25 4.24 3.24 3.24C4.24 2.25 5.41 1.46 6.76 0.87C8.11 0.29 9.55 0 11.08 0C13.99 0 16.54 1.01 18.72 3.03C20.9 5.04 22.06 7.54 22.2 10.53C22.22 10.77 22.15 10.97 21.98 11.14C21.81 11.31 21.61 11.4 21.36 11.42C21.11 11.43 20.89 11.34 20.69 11.17C20.5 10.99 20.39 10.78 20.36 10.53C20.18 8.14 19.2 6.07 17.43 4.34C15.65 2.61 13.53 1.75 11.08 1.75ZM19.71 21.45L15.29 17.03L14.55 19.28C14.46 19.53 14.29 19.66 14.04 19.65C13.79 19.64 13.62 19.52 13.54 19.27L11.37 12.03C11.31 11.83 11.35 11.66 11.51 11.51C11.66 11.35 11.83 11.31 12.03 11.37L19.27 13.54C19.52 13.62 19.64 13.79 19.65 14.04C19.66 14.29 19.53 14.46 19.28 14.55L17.03 15.29L21.47 19.71C21.72 19.96 21.84 20.25 21.84 20.58C21.84 20.91 21.72 21.2 21.47 21.45C21.22 21.7 20.93 21.82 20.59 21.82C20.25 21.82 19.96 21.7 19.71 21.45Z" fill="url(#sticky-cta-gradient-1)"/>
@@ -2659,7 +2659,7 @@ Política de Privacidade
             </defs>
         </svg>
     </span>
-    <span class="sticky-cta-button__text">Lista de interesse</span>
+    <span class="sticky-cta-button__text">Inscreva-se</span>
 </a>
 
 </main>
